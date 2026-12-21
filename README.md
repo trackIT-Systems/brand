@@ -41,7 +41,7 @@ Releases: [github.com/trackIT-Systems/brand/releases](https://github.com/trackIT
 npm install https://github.com/trackIT-Systems/brand/releases/download/v0.1.0/trackit-systems-brand-0.1.0.tgz
 ```
 
-To publish a new version: set `version` in [package.json](package.json) by pull request (major for renamed or removed tokens, assets or rules; minor for added ones; patch for changed values). After the merge, tag `main` and push the tag:
+To publish a new version: set `version` in [package.json](package.json) (major for renamed or removed tokens, assets or rules; minor for added ones; patch for changed values) and push it to `main`. Then tag `main` and push the tag:
 
 ```sh
 git tag v0.2.0 && git push origin v0.2.0
@@ -51,5 +51,5 @@ git tag v0.2.0 && git push origin v0.2.0
 
 ## Changing the brand
 
-Changes go through pull requests. The brand owner approves.
+Editors with write access push to `main` directly after `npm run build` and `npm run check` pass; other changes go through pull requests that the brand owner approves ([ADR-0013](docs/adr/0013-editors-push-to-main.md)).
 Decisions that change the rules get a record in [docs/adr/](docs/adr/).

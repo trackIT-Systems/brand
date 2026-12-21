@@ -1,6 +1,6 @@
 # 0010. Versioned releases on GitHub
 
-- Status: Accepted
+- Status: Accepted; review rule changed by [0013](0013-editors-push-to-main.md)
 - Date: 2026-11-02
 - Deciders: Jonas Höchst
 
