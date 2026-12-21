@@ -11,7 +11,7 @@ Full lockup (mark plus "trackIT systems") and the mark alone; files and where ea
 - Black logo on light backgrounds, white logo on dark or green backgrounds.
 - Circle versions for avatars and profile images.
 
-TODO(Nicole): clear space, minimum size, logo on slate-green and dark-green, misuse examples, logo color (`#000` in files vs. `#222222` in the styleguide).
+TODO(#3): clear space, minimum size, logo on slate-green and dark-green, misuse examples, logo color (`#000` in files vs. `#222222` in the styleguide).
 
 ## Color
 
@@ -103,7 +103,7 @@ The letters follow the outlined wordmark:
 
 Typeset text does not replace the wordmark: the logo has its own letter-spacing (about 0.028em in "trackIT", 0.04em in "systems") and a tighter `IT`. Always use the logo files in [assets/logo/](assets/logo/).
 
-TODO(Nicole): list the cases (e.g. hero headlines, product names, flyer titles?).
+TODO(#4): list the cases (e.g. hero headlines, product names, flyer titles?).
 
 ### Alegreya Sans and Alegreya: text typefaces
 
@@ -123,23 +123,23 @@ Body text, UI and data use **Alegreya Sans** on screen and **Alegreya** in print
 - Alegreya Sans looks smaller than most sans fonts at the same size, so running text needs a slightly larger font size. The type scale should account for it.
 - Figures are old-style by default, which suits running text. Where many numbers appear (tables, data, measurements, prices, axis labels), use lining, tabular figures: `font-variant-numeric: lining-nums tabular-nums` ([ADR-0012](docs/adr/0012-lining-figures-for-numbers.md)).
 
-TODO(Nicole): type scale; button label weight (Medium 500 or Bold 700; `semibold` above falls back to Bold); headings in print (Alegreya Bold or Alegreya Sans Bold?).
+TODO(#4): type scale; button label weight (Medium 500 or Bold 700; `semibold` above falls back to Bold); headings in print (Alegreya Bold or Alegreya Sans Bold?).
 
 ## Layout and spacing
 
-TODO: spacing scale, grid, breakpoints, maximum content width.
+TODO(#5): spacing scale, grid, breakpoints, maximum content width.
 
 ## Imagery
 
 Round crops with a slate-green ring (see Shape).
 
-TODO: photography style (field work, devices in place, real sites), what we avoid, image credits.
+TODO(#6): photography style (field work, devices in place, real sites), what we avoid, image credits.
 
 ## Figures and diagrams
 
 Interactive and static figures explain our systems and how results are handled.
 
-TODO: color use in charts (categorical, sequential), line weights, labeling, a static fallback for every interactive figure, reduced-motion behavior.
+TODO(#7): color use in charts (categorical, sequential), line weights, labeling, a static fallback for every interactive figure, reduced-motion behavior.
 
 ## Icons
 
@@ -150,8 +150,8 @@ TODO: color use in charts (categorical, sequential), line weights, labeling, a s
 - Which icon means what: [assets/icons/icons.yml](assets/icons/icons.yml). Add the concept there before using a new icon.
 - Filled variants only where outline is unreadable (very small sizes, active states).
 
-TODO(Nicole): sizes (e.g. 16 / 20 / 24px).
+TODO(#8): sizes (e.g. 16 / 20 / 24px).
 
 ## Motion
 
-TODO: durations, easing, when motion is allowed. Respect `prefers-reduced-motion`.
+TODO(#9): durations, easing, when motion is allowed. Respect `prefers-reduced-motion`.

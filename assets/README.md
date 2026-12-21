@@ -40,6 +40,6 @@ Tabler Icons, used from the official package, not copied here. [icons/icons.yml]
 
 ## Gaps
 
-TODO(Nicole):
+TODO(#3):
 - White mark (for dark backgrounds) and an SVG favicon.
 - The logo files are pure black (`#000`); the styleguide names Dunkelgrau `#222222` as the logo color. Decide which is correct.

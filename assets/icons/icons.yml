@@ -8,7 +8,7 @@
 #   notes:    optional
 
 icons:
-  # TODO(Nicole): fill from real use. Candidates to check against the glossary:
+  # TODO(#8): fill from real use. Candidates to check against the glossary:
   # - audio recording        -> microphone
   # - radio tracking (VHF)   -> antenna / radar
   # - analysis platform      -> chart-dots / server

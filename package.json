@@ -12,7 +12,7 @@
   ],
   "scripts": {
     "build": "node tokens/build.js",
-    "check": "node tokens/check.js"
+    "check": "node tokens/check.js && node scripts/check-todos.mjs preview/"
   },
   "devDependencies": {
     "style-dictionary": "5.6.1"

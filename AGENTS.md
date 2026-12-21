@@ -20,4 +20,6 @@ Editors work in a folder that holds this repo as `brand/` next to the website re
 
 Changes someone else should look at first (a new color, a logo change, a rule that changes many texts) go through a pull request instead.
 
-Status: early. Most files are skeletons; fill them from the existing design and real texts, not from invention. Mark every open point `TODO(owner):` so it stays findable.
+Status: early. Most files are skeletons; fill them from the existing design and real texts, not from invention.
+
+Open points are [GitHub issues](https://github.com/trackIT-Systems/brand/issues) in this repo. Tasks between people (asking someone, scheduling a review) go to Plane, project Backoffice. Do not leave open points as comments: where a file has to mark an open spot, write `TODO(#12): …` with the issue number; `npm run check` fails on any `TODO` without one. Close an issue with the commit that does the work (`Closes #12` in the body).

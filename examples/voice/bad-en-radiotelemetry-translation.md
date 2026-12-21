@@ -28,4 +28,4 @@ Why: Machine translation of the German page, not checked by anyone who knows the
 
 > The trackIT system works with VHF tags from several manufacturers, including Lotek, Holohil and Plecotus.
 
-TODO(brand owner): confirm the English term for "Eingriffsverfahren" (candidates: "impact assessments", "planning approval procedures") and add it to the glossary.
+TODO(#10): confirm the English term for "Eingriffsverfahren" (candidates: "impact assessments", "planning approval procedures") and add it to the glossary.

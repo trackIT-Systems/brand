@@ -238,7 +238,7 @@ terms:
     avoid: [Positions-Telemetrie]
     definition: Telemetry method that uses several receivers to determine positions and how intensively an animal uses parts of its habitat.
     notes: >-
-      TODO(brand owner): confirm the English term; the website uses "spatial use" and "positioning".
+      TODO(#10): confirm the English term; the website uses "spatial use" and "positioning".
 
   - id: tag
     de: Sender
@@ -248,8 +248,7 @@ terms:
     notes: >-
       "besendern" / "to tag" for fitting one. "transmitter" is fine in technical specs. Do not call a tag a vhf:tracker; the wiki glossary does this and needs a fix.
 
-  # TODO(brand owner): names found on the site that are not covered yet:
-  #   - the wiki glossary (wiki.trackit.systems, "Glossar") defines vhf:tracker as "Telemetrie-Sender"; it is the receiver. Fix the wiki.
+  # TODO(#10): names found on the site that are not covered yet:
   #   - partner: "Loten" on the radio telemetry page should be Lotek
   #   - EN for "Eingriffsverfahren": the site uses "intervention procedures" (wrong); candidates "impact assessments", "planning approval procedures"
   #   - person terms: neutral forms where common (Bearbeitende, Forschende, Fachleute, Gutachtende?), else *innen
